@@ -1,0 +1,41 @@
+difficultylevel,option1,option2,option3,option4,question_title,right_answer
+Easy,Berlin,Madrid,Paris,Rome,What is the capital of France?,Paris
+Easy,Venus,Mars,Jupiter,Saturn,Which planet is known as the Red Planet?,Mars
+Easy,3,4,5,22,What is 2 + 2?,4
+Medium,Charles Dickens,Mark Twain,William Shakespeare,Jane Austen,Who wrote "Romeo and Juliet"?,William Shakespeare
+Easy,Atlantic,Indian,Arctic,Pacific,What is the largest ocean on Earth?,Pacific
+Easy,Python,Java,CSS,C++,Which language is used to style web pages?,CSS
+Medium,Central Process Unit,Computer Personal Unit,Central Processing Unit,Central Processor Utility,What does CPU stand for?,Central Processing Unit
+Medium,Oxygen,Carbon Dioxide,Nitrogen,Hydrogen,Which gas is most abundant in Earth's atmosphere?,Nitrogen
+Easy,10,11,12,13,What is the square root of 144?,12
+Medium,1943,1944,1945,1946,In which year did World War II end?,1945
+Medium,Sun Microsystems,Microsoft,IBM,Oracle,Which company originally developed Java?,Sun Microsystems
+Easy,HyperText Transfer Protocol,HighText Transmission Protocol,HyperTerminal Transfer Protocol,HyperText Transmission Protocol,What does HTTP stand for?,HyperText Transfer Protocol
+Easy,Queue,Stack,Array,Tree,Which data structure follows FIFO?,Queue
+Medium,O(n),O(log n),O(n^2),O(1),What is the time complexity of binary search?,O(log n)
+Medium,final,static,abstract,private,Which keyword prevents method overriding in Java?,final
+Easy,80,443,8080,21,What is the default port for HTTPS?,443
+Medium,MongoDB,MySQL,PostgreSQL,Oracle,Which of these is NOT a relational database?,MongoDB
+Easy,Application Programming Interface,Advanced Program Integration,Automated Protocol Interface,Application Process Integration,What does API stand for?,Application Programming Interface
+Hard,@EnableAutoConfiguration,@ComponentScan,@SpringBootApplication,@Configuration,In Spring Boot which annotation enables auto-configuration?,@SpringBootApplication
+Medium,git branch name,git checkout name,git new name,git create name,Which Git command creates a new local branch?,git branch name
+Easy,Au,Ag,Fe,Pb,What is the chemical symbol for Gold?,Au
+Medium,300000 km/s,150000 km/s,500000 km/s,1000000 km/s,What is the approximate speed of light?,300000 km/s
+Easy,Heart,Liver,Lungs,Kidneys,Which organ pumps blood in the human body?,Heart
+Easy,Mitochondria,Nucleus,Ribosome,Golgi apparatus,What is known as the powerhouse of the cell?,Mitochondria
+Medium,Saturn,Jupiter,Uranus,Neptune,Which planet has the most known moons?,Saturn
+Easy,Diamond,Graphite,Quartz,Topaz,What is the hardest natural substance on Earth?,Diamond
+Easy,Oxygen,Carbon Dioxide,Nitrogen,Hydrogen,Which gas do plants absorb during photosynthesis?,Carbon Dioxide
+Easy,90 C,100 C,110 C,120 C,What is the boiling point of water at sea level?,100 C
+Easy,Hydrogen,Helium,Lithium,Carbon,Which element has atomic number 1?,Hydrogen
+Hard,Paleontology,Geology,Archaeology,Anthropology,What is the scientific study of fossils called?,Paleontology
+Easy,Leonardo da Vinci,Michelangelo,Raphael,Donatello,Who painted the Mona Lisa?,Leonardo da Vinci
+Easy,Brazil,China,UK,Japan,Which country hosted the 2016 Summer Olympics?,Brazil
+Medium,Nile,Amazon,Yangtze,Mississippi,What is traditionally considered the longest river?,Nile
+Easy,1910,1912,1915,1920,In which year did the Titanic sink?,1912
+Easy,Africa,Asia,South America,Australia,On which continent is the Sahara Desert located?,Africa
+Easy,Yen,Won,Yuan,Ringgit,What is the official currency of Japan?,Yen
+Medium,Inca,Maya,Aztec,Olmec,Which ancient civilization built Machu Picchu?,Inca
+Hard,11,7,9,13,How many time zones does Russia span?,11
+Easy,J.K. Rowling,J.R.R. Tolkien,George R.R. Martin,Stephen King,Who authored the Harry Potter book series?,J.K. Rowling
+Easy,Vatican City,Monaco,San Marino,Liechtenstein,What is the smallest sovereign state by land area?,Vatican City
